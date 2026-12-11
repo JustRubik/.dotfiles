@@ -161,6 +161,7 @@ eval "$(luarocks path --bin)"
 newPATH=""
 newPATH+="$HOME/.local/bin:"
 newPATH+="$HOME/.deno/bin:"
+newPATH+="$HOME/go/bin:"
 PATH="$newPATH$PATH"
 typeset -U PATH
 export PATH
